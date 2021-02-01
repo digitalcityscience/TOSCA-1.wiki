@@ -54,12 +54,15 @@ Check if the following folders and files exist in your OCT container.
 
 📂 geoserver_data_dir      GeoServer data directory containing data and configuration (mounted volume)
 
+
 ├  📂 data                 directory containing geodata sources: Geopackage, GeoJSON, TIFF, etc. (make sure this directory exists and is writable!)
 
 ├  📂 styles               style definitions (more styles can be found in workspaces)
 
+
 └  📂 workspaces           GeoServer workspaces (default: “raster” and “vector”). Each workspace directory contains multiple subdirectories, one for 
                             each data store.
+
 
 📂 grass                   GRASS “database directory” (mounted volume)
 
@@ -74,7 +77,9 @@ Check if the following folders and files exist in your OCT container.
 └  📂 variables            intermediate values used in computations
 
 
+
 📂 output                  PDF results (mounted volume; make sure this directory exists and is writable!)
+
 
 📂 webapp                  Node.js app root directory
 
