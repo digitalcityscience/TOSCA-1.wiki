@@ -25,6 +25,8 @@ Connect the computer to the local network, preferably using a wired connection. 
 Administrators of the OCT server(s) are required to have a basic understanding of:
 * Linux server and command-line tools
 
+
+
 ### 3.2 Overview
 The OCT is a web application, i.e. it can run either on the user’s computer or on a remote server. In any case, the machine the tool is installed on is referred to as the _server._
 
