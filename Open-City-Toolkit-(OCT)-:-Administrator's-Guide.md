@@ -181,18 +181,9 @@ Besides the rather complicated process of configuring layers in GeoServer, OCT o
 In order to upload a map file, use the “Add layer” function from the “Settings” panel in OCT.
 For a detailed description of this function please refer to the _OCT user manual._
 
-## 5 Troubleshooting
 
-### 5.1 Build errors
 
-The Docker image is configured in a way that the chance of errors is reduced to a minimum. However, various issues may occur.
 
-If building the image (“docker build” command) fails, there may be several reasons for it.
-
-#### 5.1.1 “Dockerfile: no such file or directory”
-You must run the build command from the same directory that contains the Dockerfile, or provide the correct path in the command, e.g.:
-
-`docker build -t oct <directory/containing/Dockerfile>
 
 `
 
