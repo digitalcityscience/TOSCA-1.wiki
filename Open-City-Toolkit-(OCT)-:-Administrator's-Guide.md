@@ -179,8 +179,7 @@ In order for the OCT to recognize the new layer, it is necessary to adjust its l
 
 Besides the rather complicated process of configuring layers in GeoServer, OCT offers an easy way to import maps, however, some limitations apply. Only files in GeoPackage, GeoJSON, OSM and GeoTIFF format are supported, and the imported datasets can be used by the “query” and “volcanic threat scenarios” only. They will not be added to the map.
 In order to upload a map file, use the “Add layer” function from the “Settings” panel in OCT.
-For a detailed description of this function please refer to the _OCT user manual._
-
+For a detailed description of this function please refer to the [OCT user manual.](https://github.com/citysciencelab/open-city-toolkit/wiki/Open-City-Tookit-(OCT)-:-User-manual)
 
 
 
