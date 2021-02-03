@@ -11,6 +11,7 @@ This manual is targeted to technical administrators of local OCT installations. 
 
 The OCT is capable of running on a variety of devices ranging from tablet-sized mobile devices and desktop PCs to large touchscreens. This chapter focuses on the installation of a touchscreen device, similar to the one illustrated in Fig. 1.
 
+[[images/3.png]]
 
 ### 2.1 Environment
 For the best user experience, install the table indoors and protect it from extreme temperature and humidity conditions. Place it in such a way that no direct sunlight is cast on the screen; ideally keep any natural light out of the room.
