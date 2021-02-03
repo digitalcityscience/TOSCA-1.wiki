@@ -94,7 +94,6 @@ Figure 4 is an example of the PDF result, which is the type of output to be expe
 Figure 4
 
 [[images/13.jpg]]
-
 To start the calculation, the user selects ‘Calculate time map’ from the ‘Modules’ menu, clicks ‘Run’, and the guide for each step will appear in the message panel.
 
 Step 1: The user is required to provide a start point. The ‘circlemarker’ drawing tool should be automatically activated and the user will be able to draw a marker on the map as a start point. 
