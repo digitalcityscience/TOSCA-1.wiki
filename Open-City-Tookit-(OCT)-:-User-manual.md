@@ -135,6 +135,7 @@ After the query clusters are set, the user clicks on ‘OK’ to start the calcu
 The workflow diagram in Figure 6 describes how to use the ‘query’ module:
 
 Figure 6
+
 [[images/11.jpg]]
 
 ### 3.3 Cotopaxi eruption scenarios
@@ -158,6 +159,7 @@ Step 3: The user is presented with a list of layers to query from. This will inc
 The work-flow diagram in Figure 8 describes how to use the Cotopaxi eruption scenario module:
 
 Figure 8
+
 [[images/10.jpg]]
 
 ### 4 Workshops with the Open City Toolkit
