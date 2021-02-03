@@ -50,7 +50,7 @@ Also remember that the `geoserver_data_dir/data` directory has to contain the ac
 
 Check if the following folders and files exist in your OCT container.
 
-📂 data_from_browser       destination for files sent from the client to the server
+📂 data_from_browser    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;   destination for files sent from the client to the server
 
 📂 geoserver_data_dir      GeoServer data directory containing data and configuration (mounted volume)
 
@@ -64,7 +64,7 @@ Check if the following folders and files exist in your OCT container.
                             each data store.
 
 
-📂 grass                   GRASS “database directory” (mounted volume)
+📂 grass             GRASS “database directory” (mounted volume)
 
 ├  📂 global               GRASS “location” containing datasets used by modules (make sure this directory exists and is writable!)
 
