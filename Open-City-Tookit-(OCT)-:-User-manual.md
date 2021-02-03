@@ -9,9 +9,13 @@ The main functionality of the Open City Toolkit is to visualise and analyse comp
 
 Figure 1 gives an overview of the interface.
 
+[[images/7.jpg]]
+
 The workflow of the Open City Toolkit follows the logic of a regular GIS work session. First, the user provides a ‘basemap’ which contains the basic map layers of the area of concern. Then, the user sets the selection area in which computations will take place. 
 
 Figure 2 illustrates the overall workflow of the tool. It describes the basic settings that need to be done before running each module. The detailed instructions for running each module are provided in the module section of this manual. 
+
+[[images/8.jpg]]
 
 ## 2 Settings
 
@@ -42,6 +46,11 @@ When the download is complete, the user clicks on the ‘Choose file’ button i
 In order to view the area of the uploaded basemap, the layer “Basemap bounding box” can be activated in the layer switcher.
 
 The workflow diagram in Figure 3 describes how to add a basemap:
+
+Figure 3
+
+[[images/12.jpg]]
+
 
 ### 2.2 Map layer 
 A 'map layer' is a geodata file containing geographic features related to a specific topic. It is different from the basemap, which is a general-purpose map. 
@@ -82,6 +91,10 @@ Remember, the calculation will be carried out within the ‘selection’ area on
 
 Figure 4 is an example of the PDF result, which is the type of output to be expected when using the calculate time-map module. The yellow cross is the startpoint from where the time taken to reach the perimeter of the chosen selection area (shown by the shape of the base-map) is calculated. The irregular quadrilateral is the ‘affected area’. The parts of the road network in green show that these are the fastest parts to access (in roughly three and half minutes, as shown in the legend), while the affected area significantly affects time taken to reach other parts of the selection area due to slowing down of speeds in the affected area. The parts in red show that they take the longest to reach (up to 7 to 9 minutes) and yellow and orange parts take less time in comparison.
 
+Figure 4
+
+[[images/13.jpg]]
+
 To start the calculation, the user selects ‘Calculate time map’ from the ‘Modules’ menu, clicks ‘Run’, and the guide for each step will appear in the message panel.
 
 Step 1: The user is required to provide a start point. The ‘circlemarker’ drawing tool should be automatically activated and the user will be able to draw a marker on the map as a start point. 
@@ -95,6 +108,10 @@ Step 3:  The user is asked to draw an affected area. This step is optional, so o
 After the above steps are done, the calculation should start. The time it will take varies from a few seconds to around one minute depending on the ‘resolution’ value and the size of the ‘selection’ area. When the process is complete, the user clicks on the ‘Results’ button at the top of the screen to view the PDF result. Alternatively, he/she can switch on the ‘Road-level time map’ from the layer switcher on the right side to view the results on the map window.
 
 The workflow diagram in Figure 5 describes how to use the ‘calculate time map’ module:
+
+Figure 5
+
+[[images/9.jpg]]
 
 ### 3.2 Query area
 
@@ -118,6 +135,9 @@ After the query clusters are set, the user clicks on ‘OK’ to start the calcu
 
 The workflow diagram in Figure 6 describes how to use the ‘query’ module:
 
+Figure 6
+[[images/11.jpg]]
+
 ### 3.3 Cotopaxi eruption scenarios
 
 This module is designed to help users in Latacunga, Ecuador to identify infrastructure that could be affected by threats of a potential eruption of the Cotopaxi volcano.
@@ -126,6 +146,10 @@ There are three types of threats identified: ash fall, lahar flows and lava flow
 
 Figure 7 is an example of an output with the cotopaxi eruption scenarios module. It shows the farmlands potentially affected by lahar flows in the type 5 (lahar) risk zones. In the result, the red striped area is the lahar risk zone, and the polygons with the grey fill are the affected farmlands.
 
+Figure 7
+
+[[images/14.jpg]]
+
 Step 1: The user is asked to choose a type of volcanic threat whose potential impact shall be analysed.
 
 Step 2: One is asked to choose an attribute and a value. Some values are already suggested in the value input section. After choosing the attribute and value, one clicks on ‘submit’.
@@ -133,6 +157,9 @@ Step 2: One is asked to choose an attribute and a value. Some values are already
 Step 3: The user is presented with a list of layers to query from. This will include the layers (if any) in the layer switcher and those added by the user through the ‘add layer’ function. After choosing the layer to analyse the effects on, one clicks on ‘Submit’. The PDF results can be viewed in the ‘Results’ window.
 
 The work-flow diagram in Figure 8 describes how to use the Cotopaxi eruption scenario module:
+
+Figure 8
+[[images/10.jpg]]
 
 ### 4 Workshops with the Open City Toolkit
 
