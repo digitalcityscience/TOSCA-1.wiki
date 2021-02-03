@@ -50,12 +50,12 @@ Also remember that the `geoserver_data_dir/data` directory has to contain the ac
 
 Check if the following folders and files exist in your OCT container.
 
-📂 data_from_browser&nbsp; &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;destination for files sent from the client to the server
+📂 data_from_browser &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; destination for files sent from the client to the server
 
-📂 geoserver_data_dir      GeoServer data directory containing data and configuration (mounted volume)
+📂 geoserver_data_dir &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;      GeoServer data directory containing data and configuration (mounted volume)
 
 
-├  📂 data                 directory containing geodata sources: Geopackage, GeoJSON, TIFF, etc. (make sure this directory exists and is writable!)
+├  📂 data &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;                            directory containing geodata sources: Geopackage, GeoJSON, TIFF, etc. (make sure this directory exists and is writable!)
 
 ├  📂 styles               style definitions (more styles can be found in workspaces)
 
