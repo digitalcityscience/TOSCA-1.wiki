@@ -54,51 +54,28 @@ Check if the following folders and files exist in your OCT container.
 | ------------- | ------------- |
 | 📂 data_from_browser  | destination for files sent from the client to the server  |
 | 📂 geoserver_data_dir  | GeoServer data directory containing data and configuration (mounted volume)  |
-| ├  📂 data  |   directory containing geodata sources: Geopackage, GeoJSON, TIFF, etc. (make sure this directory exists and is writable!)
-  |
+| ├  📂 data  |   directory containing geodata sources: Geopackage, GeoJSON, TIFF, etc. (make sure this directory exists and is writable!)  |
+| ├  📂 styles  |   style definitions (more styles can be found in workspaces)  |
+| └  📂 workspaces  |    GeoServer workspaces (default: “raster” and “vector”). Each workspace directory contains multiple subdirectories, one for 
+                            each data store.  |
+| 📂 grass  |    GRASS “database directory” (mounted volume)  |
+| ├  📂 global  |    GRASS “location” containing datasets used by modules (make sure this directory exists and is writable!)  |
+| ├  📂 metadata  |    directory for metadata files  |
+| ├  📂 skel  |    template for module mapsets  |
+| ├  📂 skel_permanent  |    template for the PERMANENT mapset  |
+| ├  └  📂 variables  |     intermediate values used in computations  |
+
+| 📂 output   |     PDF results (mounted volume; make sure this directory exists and is writable!)  |
+
+| 📂 webapp   |     Node.js app root directory  |
+| ├  📂 node_modules   |     external dependencies (installed during build)  |
+| ├  📂 public   |     static files  |
+| ├  📂 scripts   |    processing scripts, modules  |
+| └  📂 views    |    client-side templates, scripts, and styles  |           
 
 
-
-
-
-
-
-
-
- &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;                          
-├  📂 styles               style definitions (more styles can be found in workspaces)
-
-
-└  📂 workspaces           GeoServer workspaces (default: “raster” and “vector”). Each workspace directory contains multiple subdirectories, one for 
-                            each data store.
-
-
-📂 grass             GRASS “database directory” (mounted volume)
-
-├  📂 global               GRASS “location” containing datasets used by modules (make sure this directory exists and is writable!)
-
-├  📂 metadata             directory for metadata files
-
-├  📂 skel                 template for module mapsets
-
-├  📂 skel_permanent       template for the PERMANENT mapset
-
-└  📂 variables            intermediate values used in computations
-
-
-
-📂 output                  PDF results (mounted volume; make sure this directory exists and is writable!)
-
-
-📂 webapp                  Node.js app root directory
-
-├  📂 node_modules         external dependencies (installed during build)
-
-├  📂 public               static files
-
-├  📂 scripts              processing scripts, modules
-
-└  📂 views                client-side templates, scripts, and styles
+                     
+               
 
 
                 
