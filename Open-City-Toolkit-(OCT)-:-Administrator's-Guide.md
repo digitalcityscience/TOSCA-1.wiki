@@ -28,6 +28,22 @@ Connect the computer to the local network, preferably using a wired connection. 
 Administrators of the OCT server(s) are required to have a basic understanding of:
 * Linux server and command-line tools
 
+The recommended way of installing OCTOPI is via Docker on a Linux host
+system. For guidance on how to install Docker, please refer to the
+official guide [here.](https://docs.docker.com/engine/install/)
+
+If Docker is not used, a Linux system is required as well as several
+additional dependencies – in this case please refer to the "Without
+Docker" section of the README file.
+
+If only Windows is available as a host system, you need to create a
+Linux environment using virtualization software (e.g., Virtualbox or
+VMWare). Then you can install the OCT  with Docker within that Linux
+environment.
+
+Virtualbox: [https://www.virtualbox.org/](https://www.virtualbox.org/)
+VMWare: [https://www.vmware.com/*.html](https://www.vmware.com/*.html)
+
 
 
 ### 3.2 Overview
