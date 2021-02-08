@@ -56,10 +56,13 @@ Check if the following folders and files exist in your OCT container.
     <td>destination for files sent from the client to the server</td>
   </tr>
  <tr>
-    <td> geoserver_data_dir</td>
+    <td>📂 geoserver_data_dir</td>
     <td>GeoServer data directory containing data and configuration (mounted volume)</td>
   </tr>
-
+ <tr>
+    <td>📂 data</td>
+    <td>sources: Geopackage, GeoJSON, TIFF, etc. (make sure this directory exists and is writable!)</td>
+  </tr>
 
 
 
