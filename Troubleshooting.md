@@ -62,7 +62,7 @@ Check if the following folders and files exist in your OCT container.
 | ├  📂 metadata  |    directory for metadata files  |
 | ├  📂 skel  |    template for module mapsets  |
 | ├  📂 skel_permanent  |    template for the PERMANENT mapset  |
-| └  📂 variables  |     intermediate values used in computations  |
+|  └  📂 variables  |     intermediate values used in computations  |
 | 📂 output   |     PDF results (mounted volume; make sure this directory exists and is writable!)  |
 | 📂 webapp   |     Node.js app root directory  |
 | ├  📂 node_modules   |     external dependencies (installed during build)  |
