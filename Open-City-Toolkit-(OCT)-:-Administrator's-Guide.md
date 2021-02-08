@@ -48,6 +48,7 @@ VMWare: [https://www.vmware.com/](https://www.vmware.com/)
 **Multi-user support** - Since the user system is not yet available in OCTOPI, it is recommended that the system be used by one user at a time. Possible issues when used simultaneously by multiple users are:
 
 (i) Selection/Resolution/Base map inconsistency - all users share the same set of these basic settings at any given point of time. When one user resets the settings, the change will affect all users accessing the app from different clients.
+
 (ii) Performance issue - since GIS calculations are conducted on one single instance of GRASS installed on one server, the system will be slowed down if multiple calculation tasks are running at the same time.
 
 
