@@ -50,6 +50,19 @@ Also remember that the `geoserver_data_dir/data` directory has to contain the ac
 
 Check if the following folders and files exist in your OCT container.
 
+<table style="width:100%">
+ <tr>
+    <td>📂 data_from_browser</td>
+    <td>destination for files sent from the client to the server</td>
+  </tr>
+ <tr>
+    <td> geoserver_data_dir</td>
+    <td>GeoServer data directory containing data and configuration (mounted volume)</td>
+  </tr>
+
+
+
+
 📂 data_from_browser &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; destination for files sent from the client to the server
 
 📂 geoserver_data_dir &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;      GeoServer data directory containing data and configuration (mounted volume)
