@@ -54,6 +54,8 @@ Check if the following folders and files exist in your OCT container.
 | ------------- | ------------- |
 | 📂 data_from_browser  | destination for files sent from the client to the server  |
 | 📂 geoserver_data_dir  | GeoServer data directory containing data and configuration (mounted volume)  |
+| ├  📂 data  |   directory containing geodata sources: Geopackage, GeoJSON, TIFF, etc. (make sure this directory exists and is writable!)
+  |
 
 
 
@@ -61,13 +63,9 @@ Check if the following folders and files exist in your OCT container.
 
 
 
-📂 data_from_browser &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; destination for files sent from the client to the server
-
-📂 geoserver_data_dir &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;      GeoServer data directory containing data and configuration (mounted volume)
 
 
-├  📂 data &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;                            directory containing geodata sources: Geopackage, GeoJSON, TIFF, etc. (make sure this directory exists and is writable!)
-
+ &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;                          
 ├  📂 styles               style definitions (more styles can be found in workspaces)
 
 
