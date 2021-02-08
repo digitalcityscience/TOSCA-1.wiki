@@ -43,7 +43,7 @@ environment.
 
 Virtualbox: [https://www.virtualbox.org/](https://www.virtualbox.org/)
 
-VMWare: [https://www.vmware.com/*.html](https://www.vmware.com/*.html)
+VMWare: [https://www.vmware.com/](https://www.vmware.com/)
 
 
 
