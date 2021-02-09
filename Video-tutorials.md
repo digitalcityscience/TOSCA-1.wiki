@@ -17,16 +17,16 @@ It is divided into four sections. Other than the introductory video, the three r
 
 
 **For Developers**
-1. GRASS GIS Commandline: Explains how to start GRASS, how to use GRASS command line, accessing Linux commands through GRASS command line and learning menus as commands.
-2. GRASS GIS Data Structure: Explains GRASS data structure, locations, mapsets, accessing data, import/export data.
-3. GRASS GIS Scripting: Explains how to use grass script to do spatial analysis for vector map (v.extract). The content includes an explanation on how to set resolution and set region.
-4. GRASS GIS Optimization: Explains how to set variables through input parameters in a sh script and call this process from another grass script.
+1. [GRASS GIS Commandline](https://vimeo.com/488066481): Explains how to start GRASS, how to use GRASS command line, accessing Linux commands through GRASS command line and learning menus as commands.
+2. [GRASS GIS Data Structure](https://vimeo.com/486050481): Explains GRASS data structure, locations, mapsets, accessing data, import/export data.
+3. [GRASS GIS Scripting](https://vimeo.com/488067081): Explains how to use grass script to do spatial analysis for vector map (v.extract). The content includes an explanation on how to set resolution and set region.
+4. [GRASS GIS Optimization](https://vimeo.com/488067759): Explains how to set variables through input parameters in a sh script and call this process from another grass script.
 
 
 **For Users**
-1. Introduction User Interface: Helps you to familiarise yourself with the Open City Toolkit user interface. Learn which settings are relevant and what their effect will be on the use of the tool.
-2. Basemap: Explains how to take the first steps of adding a basemap before using the modules.
-3. Calculate Time Map Module: Explains how to use the Calculate Time Map module, the different analyses you can conduct with it and which parameters you can change.
-4. Query Area Module: Explains how to use the query area module, the different analyses you can conduct with it and which parameters you can change.
-5. Cotopaxi Eruption Scenarios: Explains how to use the Cotopaxi Eruption Scenarios module, the different analyses you can conduct with it and which parameters you can change.
+1. [Introduction User Interface](https://vimeo.com/485898762): Helps you to familiarise yourself with the Open City Toolkit user interface. Learn which settings are relevant and what their effect will be on the use of the tool.
+2. [Basemap](https://vimeo.com/485899426): Explains how to take the first steps of adding a basemap before using the modules.
+3. [Calculate Time Map Module](https://vimeo.com/485899640): Explains how to use the Calculate Time Map module, the different analyses you can conduct with it and which parameters you can change.
+4. [Query Area Module](https://vimeo.com/485900901): Explains how to use the query area module, the different analyses you can conduct with it and which parameters you can change.
+5. [Cotopaxi Eruption Scenarios](https://vimeo.com/485902050): Explains how to use the Cotopaxi Eruption Scenarios module, the different analyses you can conduct with it and which parameters you can change.
 
