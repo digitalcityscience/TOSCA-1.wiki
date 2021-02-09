@@ -8,6 +8,8 @@ It is divided into four sections. Other than the introductory video, the three r
 &nbsp;
 &nbsp;
 &nbsp;
+
+
 **For Administrators**
 1. [Deployment](https://vimeo.com/482680855): Explains how to set up the system on a server and how to configure the instance.
 2. [Data Preparation](https://vimeo.com/482681808): Explains how to review layer properties and attributes, how to check the projection system, and how to convert data.
@@ -16,12 +18,21 @@ It is divided into four sections. Other than the introductory video, the three r
 5. [GeoServer Configure OCT](https://vimeo.com/482691078): Explains how to configure the source code and build the Open City Toolkit.
 6. [GRASS GIS Basics](https://vimeo.com/482695732): Gives a general introduction to GRASS GIS, which is the 'engine' of the Open City Toolkit.
 
+&nbsp;
+&nbsp;
+&nbsp;
+
 
 **For Developers**
 1. [GRASS GIS Commandline](https://vimeo.com/488066481): Explains how to start GRASS, how to use GRASS command line, accessing Linux commands through GRASS command line and learning menus as commands.
 2. [GRASS GIS Data Structure](https://vimeo.com/486050481): Explains GRASS data structure, locations, mapsets, accessing data, import/export data.
 3. [GRASS GIS Scripting](https://vimeo.com/488067081): Explains how to use grass script to do spatial analysis for vector map (v.extract). The content includes an explanation on how to set resolution and set region.
 4. [GRASS GIS Optimization](https://vimeo.com/488067759): Explains how to set variables through input parameters in a sh script and call this process from another grass script.
+
+
+&nbsp;
+&nbsp;
+&nbsp;
 
 
 **For Users**
