@@ -8,8 +8,7 @@ It is divided into four sections. Other than the introductory video, the three r
 
 
 **For Administrators**
-1. Deployment: Explains how to set up the system on a server and how to configure the instance.
-[Deployment](https://vimeo.com/482680855)
+1. [Deployment](https://vimeo.com/482680855): Explains how to set up the system on a server and how to configure the instance.
 2. [Data Preparation](https://vimeo.com/482681808): Explains how to review layer properties and attributes, how to check the projection system, and how to convert data.
 3. [Thematic Maps](https://vimeo.com/482683137): Explains how to overlay relevant layers to create thematic maps and how to produce static maps with a legend.
 4. [GeoServer Data Publishing ](https://vimeo.com/482690402): Explains how to upload geopackages into Geoserver and set the symbology.
