@@ -5,10 +5,9 @@ It is divided into four sections. Other than the introductory video, the three r
 **Introduction**
 1. [Overview](https://vimeo.com/482680694): Gives an introduction to the system architecture of the Open City Toolkit. It also provides an overview of the video tutorial series.
 
-
-
-
-
+&nbsp;
+&nbsp;
+&nbsp;
 **For Administrators**
 1. [Deployment](https://vimeo.com/482680855): Explains how to set up the system on a server and how to configure the instance.
 2. [Data Preparation](https://vimeo.com/482681808): Explains how to review layer properties and attributes, how to check the projection system, and how to convert data.
