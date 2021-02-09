@@ -3,8 +3,8 @@ The Open City Toolkit has a Vimeo page that contains a collection of video tutor
 It is divided into four sections. Other than the introductory video, the three remaining sections are based on the type of end-user: Administrators, Developers and Users.  Following is the entire list of videos on the page along with their descriptions:
 
 **Introduction**
-1. Overview: Gives an introduction to the system architecture of the Open City Toolkit. It also provides an overview of the video tutorial series.
-[Overview - OpenCityToolkit - Video Tutorial Series](https://vimeo.com/482680694)
+1. [Overview](https://vimeo.com/482680694): Gives an introduction to the system architecture of the Open City Toolkit. It also provides an overview of the video tutorial series.
+
 
 
 **For Administrators**
