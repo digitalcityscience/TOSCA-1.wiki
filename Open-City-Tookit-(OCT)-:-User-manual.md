@@ -81,7 +81,7 @@ Modules are computational functions that generate specific analytic results. The
 
 ### 3.1 Calculate time map
 
-The ‘Calculate time map’ module creates an isochrone, showing the time it takes to reach any part of the selected area from a ‘start point’. Optionally, ‘via points’ and an ‘affected area’ can be defined.
+The ‘Calculate time map’ module creates an isochrone, showing the time it takes to reach any part of the selected area from a ‘start point’. Optionally,  an ‘affected area’ can be defined.
 
 The meaning of ‘start point’ and ‘affected area’ are illustrated by an example:
 
