@@ -83,11 +83,11 @@ Modules are computational functions that generate specific analytic results. The
 
 The ‘Calculate time map’ module creates an isochrone, showing the time it takes to reach any part of the selected area from a ‘start point’. Optionally, ‘via points’ and an ‘affected area’ can be defined.
 
-The meaning of ‘start point’, ‘via point’ and ‘affected area’ are illustrated by an example:
+The meaning of ‘start point’ and ‘affected area’ are illustrated by an example:
 
-Imagine there is a fire truck trying to reach a fire. ‘Start point’ is where the truck starts from. A ‘via point’ is a location that has to be reached first, for example a water tank. An ‘affected area’ is an area where traffic is slowed down (for example, because of a street parade). 
+Imagine there is a fire truck trying to reach a fire. ‘Start point’ is where the truck starts from. An ‘affected area’ is an area where traffic is slowed down (for example, because of a street parade). 
 
-Remember, the calculation will be carried out within the ‘selection’ area only. Therefore, the ‘start point’, the ‘via point’ and the ‘affected area’ all need to be within the limits of the ‘selection’ area. To view the current selection, the ‘Current selection’ layer in the layer switcher can be activated. 
+Remember, the calculation will be carried out within the ‘selection’ area only. Therefore, the ‘start point’ and the ‘affected area’ all need to be within the limits of the ‘selection’ area. To view the current selection, the ‘Current selection’ layer in the layer switcher can be activated. 
 
 Figure 4 is an example of the PDF result, which is the type of output to be expected when using the calculate time-map module. The yellow cross is the startpoint from where the time taken to reach the perimeter of the chosen selection area (shown by the shape of the base-map) is calculated. The irregular quadrilateral is the ‘affected area’. The parts of the road network in green show that these are the fastest parts to access (in roughly three and half minutes, as shown in the legend), while the affected area significantly affects time taken to reach other parts of the selection area due to slowing down of speeds in the affected area. The parts in red show that they take the longest to reach (up to 7 to 9 minutes) and yellow and orange parts take less time in comparison.
 
@@ -100,9 +100,7 @@ Step 1: The user is required to provide a start point. The ‘circlemarker’ dr
 
 When the drawing is done, the user clicks ‘Save’ in the message panel.
 
-Step 2: The user will be asked to draw a via point. This step is optional, so one can either click ‘Cancel’ to skip this step or draw a via point and click ‘Save’. The process of drawing a via point is exactly the same as drawing a start point.
-
-Step 3:  The user is asked to draw an affected area. This step is optional, so one can either click ‘Skip’ to skip this step or draw an affected area and click ‘Save’. To draw an affected area, the ‘polygon’ drawing tool can be used. After the drawing is done, the user clicks on ‘Save’ to continue.
+Step 2:  The user is asked to draw an affected area. This step is optional, so one can either click ‘Skip’ to skip this step or draw an affected area and click ‘Save’. To draw an affected area, the ‘polygon’ drawing tool can be used. After the drawing is done, the user clicks on ‘Save’ to continue.
 
 After the above steps are done, the calculation should start. The time it will take varies from a few seconds to around one minute depending on the ‘resolution’ value and the size of the ‘selection’ area. When the process is complete, the user clicks on the ‘Results’ button at the top of the screen to view the PDF result. Alternatively, he/she can switch on the ‘Road-level time map’ from the layer switcher on the right side to view the results on the map window.
 
