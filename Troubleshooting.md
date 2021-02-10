@@ -36,7 +36,7 @@ If you experience a behavior of the app that is likely a bug, please report it o
 
 Typically, when an error occurs within the backend it is displayed in the bottom left corner of the screen, similar to “Error: Some error message here”. The error message often gives an indication to what has gone wrong in the backend, but it may as well be uninformative. In order to dig deeper into the possible reasons for the error, it can be helpful to read the complete logs that were written at the time of the failure. All output is logged to standard output if the container has been started without the “-d” option; otherwise it can be retrieved using the “docker logs oct” command.
 
-If such an error message occurs, please report the error to your developer team or directly on GitHub.
+If such an error message occurs, please report the error to your developer team or directly on the [Github issues page](https://github.com/citysciencelab/open-city-toolkit/issues).
 
 ### 5.2.3 GeoServer errors
 
