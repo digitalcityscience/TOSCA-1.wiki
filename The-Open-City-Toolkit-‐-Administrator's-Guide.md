@@ -1,4 +1,4 @@
-# Open City Toolkit (OCT): Administrator’s Guide
+# Open City Toolkit (OCT) - Administrator’s Guide
 
 ## 1 Introduction
 
