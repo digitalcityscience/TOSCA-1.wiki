@@ -70,7 +70,9 @@ Check if the following folders and files exist in your OCT container.
 | ├  📂 scripts   |    processing scripts, modules  |
 | └  📂 views    |    client-side templates, scripts, and styles  |           
 
+## 5.4 Open Source 
 
+Any user can edit this version.
                      
                
 
