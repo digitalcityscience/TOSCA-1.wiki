@@ -2,16 +2,16 @@
 
 **Table of contents**
 
-[1 Introduction](#1-introduction)
+**[1 Introduction](#1-introduction)**
 
-[2 Hardware setup](#2-Hardware-setup)
+**[2 Hardware setup](#2-Hardware-setup)**
 > [2.1 Environment](#21-Environment)
 >
 > [2.2 Power](#22-Power)
 >
 > [2.3 Network](#23-Network)
 
-[3 Server setup](#3-Server-setup)
+**[3 Server setup](#3-Server-setup)**
 > [3.1 What you need to know](#31-What-you-need-to-know)
 >
 > [3.2 Overview](#32-Overview)
@@ -26,7 +26,7 @@
 >
 > [3.6 Installation](#36-Installation)
 
-[4 Data preparation](#4-Data-preparation)
+**[4 Data preparation](#4-Data-preparation)**
 > [4.1 What you need to know](#41-What-you-need-to-know)
 >
 > [4.2 Base map](#42-Base-map)
