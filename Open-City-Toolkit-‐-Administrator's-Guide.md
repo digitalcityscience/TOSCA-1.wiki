@@ -21,6 +21,30 @@
 > [3.4 Option 2: Remote server](#34-Option-2-Remote-server)
 >
 > [3.5 Option 3: Cloud](#35-Option-3-Cloud)
+>
+> [3.6 Installation](#36-Installation)
+>
+> [3.6 Installation](#36-Installation)
+
+[4 Data preparation](#4-Data-preparation)
+> [4.1 What you need to know](#41-What-you-need-to-know)
+>
+> [4.2 Base map](#42-Base-map)
+>
+> [4.3 Thematic maps](#43-Thematic-maps)
+>
+> [4.3.1 Managing maps in GeoServer](#431-Managing-maps-in-GeoServer)
+>> 
+>> [4.3.1.1 Prepare the data source](#4311-Prepare-the-data-source)
+>> 
+>>  [4.3.1.2 Create the layer](#4312-Create-the-layer)
+>> 
+>>  [4.3.1.3 Configure OCT to use the layer](#4313-Configure-OCT-to-use-the-layer)
+>
+> [4.3.2 Managing maps in OCT](#432-Managing-maps-in-OCT)
+
+
+
 
 ## 1 Introduction
 
