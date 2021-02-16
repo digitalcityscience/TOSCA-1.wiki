@@ -1,5 +1,26 @@
 # Troubleshooting
 
+**Table of contents**
+
+[1.1 Build errors](#11-Build-errors)
+> [1.1.1 “Dockerfile: no such file or directory”](#111-Dockerfile-no-such-file-or-directory)
+> 
+> [1.1.2 Error downloading sources](#112-Error-downloading-sources)
+> 
+> [1.1.3 Error running “apt-get”](#113-Error-running-apt-get)
+
+[1.2 Runtime errors](#12-Runtime-errors)
+> [1.2.1 Frontend errors](#121-Frontend-errors)
+> 
+> [1.2.2 Backend errors](#122-Backend-errors)
+> 
+> [1.2.3 GeoServer errors](#123-GeoServer-errors)
+
+[1.3 Folder structure](#13-Folder-structure)
+
+
+
+
 ## 1.1 Build errors
 
 The Docker image is configured in a way that the chance of errors is reduced to a minimum. However, various issues may occur.
