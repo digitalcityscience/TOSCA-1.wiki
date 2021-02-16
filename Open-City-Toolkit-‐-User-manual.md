@@ -2,9 +2,9 @@
 
 **Table of contents**
 
-[1 Introduction](#1-introduction)
+**[1 Introduction](#1-introduction)**
 
-[2 Settings](#2-Settings)
+**[2 Settings](#2-Settings)**
 > [2.1 Basemap](#21-Basemap)
 > 
 > [2.2 Map layer](#22-Map-layer) 
@@ -13,14 +13,14 @@
 > 
 > [2.4 Resolution](#24-Resolution)
 
-[3 Modules](#3-Modules)
+**[3 Modules](#3-Modules)**
 > [3.1 Calculate time map](#31-Calculate-time-map)
 > 
 > [3.2 Query area](#32-Query-area) 
 > 
 > [3.3 Cotopaxi eruption scenarios](#33-Cotopaxi-eruption-scenarios) 
 
-[4 Workshops with the Open City Toolkit](#4-Workshops-with-the-Open-City-Toolkit)
+**[4 Workshops with the Open City Toolkit](#4-Workshops-with-the-Open-City-Toolkit)**
 
 
 
