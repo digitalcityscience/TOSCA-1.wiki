@@ -1,5 +1,29 @@
 # Open City Toolkit User Manual
 
+**Table of contents**
+
+[1 Introduction](#1-introduction)
+
+[2 Settings](#2-Settings)
+> [2.1 Basemap](#21-Basemap)
+> 
+> [2.2 Map layer](#22-Map-layer) 
+> 
+> [2.3 Selection](#23-Selection) 
+> 
+> [2.4 Resolution](#24-Resolution)
+
+[3 Modules](#3-Modules)
+> [3.1 Calculate time map](#31-Calculate-time-map)
+> 
+> [3.2 Query area](#32-Query-area) 
+> 
+> [3.3 Cotopaxi eruption scenarios](#33-Cotopaxi-eruption-scenarios) 
+
+[4 Workshops with the Open City Toolkit](#4-Workshops-with-the-Open-City-Toolkit)
+
+
+
 ## 1 Introduction
 The Open City Toolkit was developed in cooperation between the CityScienceLab of the HafenCity University Hamburg (HCU) and Deutsche Gesellschaft für Internationale Zusammenarbeit GmbH (GIZ) in India and Ecuador. It is an open source tool and the software for this project is based entirely on open source components. 
 
