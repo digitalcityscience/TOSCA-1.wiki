@@ -1,5 +1,27 @@
 # Open City Toolkit (OCT) - Administrator’s Guide
 
+**Table of contents**
+
+[1 Introduction](#1-introduction)
+
+[2 Hardware setup](#2-Hardware-setup)
+> [2.1 Environment](#21-Environment)
+>
+> [2.2 Power](#22-Power)
+>
+> [2.3 Network](#23-Network)
+
+[3 Server setup](#3-Server-setup)
+> [3.1 What you need to know](#31-What-you-need-to-know)
+>
+> [3.2 Overview](#32-Overview)
+>
+> [3.3 Option 1: Local setup](#33-Option-1-Local-setup)
+>
+> [3.4 Option 2: Remote server](#34-Option-2-Remote-server)
+>
+> [3.5 Option 3: Cloud](#35-Option-3-Cloud)
+
 ## 1 Introduction
 
 The Open City Toolkit (OCT) was developed in cooperation between the CityScienceLab of the HafenCity University Hamburg (HCU) and Deutsche Gesellschaft für Internationale Zusammenarbeit GmbH (GIZ) in India and Ecuador. It is an open source tool and the software for this project is based entirely on open source components.
