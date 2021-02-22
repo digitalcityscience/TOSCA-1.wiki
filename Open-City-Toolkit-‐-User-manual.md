@@ -105,11 +105,14 @@ Modules are computational functions that generate specific analytic results. The
 
 ### 3.1 Calculate time map
 
-The ‘Calculate time map’ module creates an isochrone, showing the time it takes to reach any part of the selected area from a ‘start point’. Optionally,  an ‘affected area’ can be defined.
+The ‘Calculate time map’ module creates an isochrone, showing the time it takes to reach any part of the selected area from a ‘start point’. 
 
-The meaning of ‘start point’ and ‘affected area’ are illustrated by an example:
+The time-map module can calculate the time map for three different transport modes: car, bicycle and by foot. At the start of the module, the user can choose between the three options. 
+Please note that the module calculates the time-map on the basis of the existing road network and does not consider bicycling or walking infrastructure. The speeds used for the calculations are averages for the different road types and transport modes, as shown in table 1.
 
-Imagine there is a fire truck trying to reach a fire. ‘Start point’ is where the truck starts from. An ‘affected area’ is an area where traffic is slowed down (for example, because of a street parade). 
+In case the average speeds in the user’s chosen location are different from the ones used by the system, there is the possibility to adapt the average speeds for all road types and transport modes. This needs to be done by an administrator, who will find instructions in the [administrator's guide](https://github.com/citysciencelab/open-city-toolkit/wiki/Open-City-Toolkit-%E2%80%90-Administrator's-Guide).
+
+As an option, an ‘affected area’ can be defined. An ‘affected area’ is an area where traffic is slowed down (for example, because of a street parade or flooding). 
 
 Remember, the calculation will be carried out within the ‘selection’ area only. Therefore, the ‘start point’ and the ‘affected area’ both need to be within the limits of the ‘selection’ area. To view the current selection, the ‘Current selection’ layer in the layer switcher can be activated. 
 
@@ -120,11 +123,13 @@ Figure 4
 [[images/13.jpg]]
 To start the calculation, the user selects ‘Calculate time map’ from the ‘Modules’ menu, clicks ‘Run’, and the guide for each step will appear in the message panel.
 
-Step 1: The user is required to provide a start point. The ‘circlemarker’ drawing tool should be automatically activated and the user will be able to draw a marker on the map as a start point. 
+Step 1: The user defines the transport mode for the calculation. There is a choice between ‘car’, ‘bike’ and ‘by foot’.
+
+Step 2: The user is required to provide a start point. The ‘circlemarker’ drawing tool should be automatically activated and the user will be able to draw a marker on the map as a start point. 
 
 When the drawing is done, the user clicks ‘Save’ in the message panel.
 
-Step 2:  The user is asked to draw an affected area. This step is optional, so one can either click ‘Skip’ to skip this step or draw an affected area and click ‘Save’. To draw an affected area, the ‘polygon’ drawing tool can be used. After the drawing is done, the user clicks on ‘Save’ to continue.
+Step 3:  The user is asked to draw an affected area. This step is optional, so one can either click ‘Skip’ to skip this step or draw an affected area and click ‘Save’. To draw an affected area, the ‘polygon’ drawing tool can be used. After the drawing is done, the user clicks on ‘Save’ to continue.
 
 After the above steps are done, the calculation should start. The time it will take varies from a few seconds to around one minute depending on the ‘resolution’ value and the size of the ‘selection’ area. When the process is complete, the user clicks on the ‘Results’ button at the top of the screen to view the PDF result. Alternatively, he/she can switch on the ‘Road-level time map’ from the layer switcher on the right side to view the results on the map window.
 
