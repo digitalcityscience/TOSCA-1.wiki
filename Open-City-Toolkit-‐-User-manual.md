@@ -124,6 +124,8 @@ Please note that the module calculates the time-map on the basis of the existing
 |  Footways | 12  |
 
 
+
+
 **Walking**
 | Type of road  | Assigned values |
 | ------------- | ------------- |
