@@ -123,8 +123,8 @@ Please note that the module calculates the time-map on the basis of the existing
 |  Living streets | 12  |
 |  Footways | 12  |
 
-
-
+&nbsp;
+&nbsp;
 
 **Walking**
 | Type of road  | Assigned values |
