@@ -108,12 +108,12 @@ Modules are computational functions that generate specific analytic results. The
 The ‘Calculate time map’ module creates an isochrone, showing the time it takes to reach any part of the selected area from a ‘start point’. 
 
 The time-map module can calculate the time map for three different transport modes: car, bicycle and by foot. At the start of the module, the user can choose between the three options. 
-Please note that the module calculates the time-map on the basis of the existing road network and does not consider bicycling or walking infrastructure. The speeds used for the calculations are averages for the different road types and transport modes, as shown in table 1\
+Please note that the module calculates the time-map on the basis of the existing road network and does not consider bicycling or walking infrastructure. The speeds used for the calculations are averages for the different road types and transport modes, as shown in tables 1, 2 and 3.
 
 &nbsp;
 &nbsp;
 
-**Automobile**
+**Table 1- Automobile**
 | Type of road  | Assigned values in km/hr |
 | ------------- | ------------- |
 |  Motorways | 80  |
@@ -129,7 +129,7 @@ Please note that the module calculates the time-map on the basis of the existing
 &nbsp;
 &nbsp;
 
-**Bicycle**
+**Table 2- Bicycle**
 | Type of road  | Assigned values in km/hr |
 | ------------- | ------------- |
 |  Motorways | 0  |
@@ -145,7 +145,7 @@ Please note that the module calculates the time-map on the basis of the existing
 &nbsp;
 &nbsp;
 
-**Walking**
+**Table 3- Walking**
 | Type of road  | Assigned values in km/hr |
 | ------------- | ------------- |
 |  Motorways | 0  |
