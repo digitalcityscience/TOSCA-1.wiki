@@ -111,7 +111,7 @@ The time-map module can calculate the time map for three different transport mod
 Please note that the module calculates the time-map on the basis of the existing road network and does not consider bicycling or walking infrastructure. The speeds used for the calculations are averages for the different road types and transport modes, as shown in table 1.
 
 **Automobile**
-| Type of road  | Assigned values |
+| Type of road  | Assigned values in km/hr |
 | ------------- | ------------- |
 |  Motorways | 80  |
 |  Trunk and primary | 60  |
@@ -127,7 +127,7 @@ Please note that the module calculates the time-map on the basis of the existing
 &nbsp;
 
 **Bicycle**
-| Type of road  | Assigned values |
+| Type of road  | Assigned values in km/hr |
 | ------------- | ------------- |
 |  Motorways | 0  |
 |  Trunk and primary | 0  |
@@ -143,7 +143,7 @@ Please note that the module calculates the time-map on the basis of the existing
 &nbsp;
 
 **Walking**
-| Type of road  | Assigned values |
+| Type of road  | Assigned values in km/hr |
 | ------------- | ------------- |
 |  Motorways | 0  |
 |  Trunk and primary | 0  |
