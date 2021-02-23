@@ -108,11 +108,11 @@ Modules are computational functions that generate specific analytic results. The
 The ‘Calculate time map’ module creates an isochrone, showing the time it takes to reach any part of the selected area from a ‘start point’. 
 
 The time-map module can calculate the time map for three different transport modes: car, bicycle and by foot. At the start of the module, the user can choose between the three options. 
-Please note that the module calculates the time-map on the basis of the existing road network and does not consider bicycling or walking infrastructure. The speeds used for the calculations are averages for the different road types and transport modes, as shown in table 1.
-
+Please note that the module calculates the time-map on the basis of the existing road network and does not consider bicycling or walking infrastructure. The speeds used for the calculations are averages for the different road types and transport modes, as shown in table 1\
 
 &nbsp;
 &nbsp;
+
 **Automobile**
 | Type of road  | Assigned values in km/hr |
 | ------------- | ------------- |
@@ -158,7 +158,8 @@ Please note that the module calculates the time-map on the basis of the existing
 |  Living streets | 5  |
 |  Footways | 5  |
 
-
+&nbsp;
+&nbsp;
 
 In case the average speeds in the user’s chosen location are different from the ones used by the system, there is the possibility to adapt the average speeds for all road types and transport modes. This needs to be done by an administrator, who will find instructions in the [administrator's guide](https://github.com/citysciencelab/open-city-toolkit/wiki/Open-City-Toolkit-%E2%80%90-Administrator's-Guide).
 
