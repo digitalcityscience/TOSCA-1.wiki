@@ -33,11 +33,15 @@ The main functionality of the Open City Toolkit is to visualise and analyse comp
 
 Figure 1 gives an overview of the interface.
 
+**Figure 1**
+
 [[images/7.jpg]]
 
 The workflow of the Open City Toolkit follows the logic of a regular GIS work session. First, the user provides a ‘basemap’ which contains the basic map layers of the area of concern. Then, the user sets the selection area in which computations will take place. 
 
 Figure 2 illustrates the overall workflow of the tool. It describes the basic settings that need to be done before running each module. The detailed instructions for running each module are provided in the module section of this manual. 
+
+**Figure 2**
 
 [[images/8.jpg]]
 
@@ -71,7 +75,7 @@ In order to view the area of the uploaded basemap, the layer “Basemap bounding
 
 The workflow diagram in Figure 3 describes how to add a basemap:
 
-Figure 3
+**Figure 3**
 
 [[images/12.jpg]]
 
@@ -138,7 +142,7 @@ Remember, the calculation will be carried out within the ‘selection’ area on
 
 Figure 4 is an example of the PDF result, which is the type of output to be expected when using the calculate time-map module. The yellow cross is the startpoint from where the time taken to reach the perimeter of the chosen selection area (shown by the shape of the base-map) is calculated. The irregular quadrilateral is the ‘affected area’. The parts of the road network in green show that these are the fastest parts to access (in roughly three and half minutes, as shown in the legend), while the affected area significantly affects time taken to reach other parts of the selection area due to slowing down of speeds in the affected area. The parts in red show that they take the longest to reach (up to 7 to 9 minutes) and yellow and orange parts take less time in comparison.
 
-Figure 4
+**Figure 4**
 
 [[images/13.jpg]]
 To start the calculation, the user selects ‘Calculate time map’ from the ‘Modules’ menu, clicks ‘Run’, and the guide for each step will appear in the message panel.
@@ -155,7 +159,7 @@ After the above steps are done, the calculation should start. The time it will t
 
 The workflow diagram in Figure 5 describes how to use the ‘calculate time map’ module:
 
-Figure 5
+**Figure 5**
 
 [[images/9.jpg]]
 
@@ -181,7 +185,7 @@ After the query clusters are set, the user clicks on ‘OK’ to start the calcu
 
 The workflow diagram in Figure 6 describes how to use the ‘query’ module:
 
-Figure 6
+**Figure 6**
 
 [[images/11.jpg]]
 
@@ -193,7 +197,7 @@ There are three types of threats identified: ash fall, lahar flows and lava flow
 
 Figure 7 is an example of an output with the cotopaxi eruption scenarios module. It shows the farmlands potentially affected by lahar flows in the type 5 (lahar) risk zones. In the result, the red striped area is the lahar risk zone, and the polygons with the grey fill are the affected farmlands.
 
-Figure 7
+**Figure 7**
 
 [[images/14.jpg]]
 
@@ -205,7 +209,7 @@ Step 3: The user is presented with a list of layers to query from. This will inc
 
 The work-flow diagram in Figure 8 describes how to use the Cotopaxi eruption scenario module:
 
-Figure 8
+**Figure 8**
 
 [[images/10.jpg]]
 
