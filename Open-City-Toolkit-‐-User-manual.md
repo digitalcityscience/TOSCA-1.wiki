@@ -171,9 +171,7 @@ As in the time map module, the querying calculation will only work on the ‘sel
 
 To start the calculation, the user selects ‘Query area’ from the ‘Modules’ menu, and clicks ‘Run’. Step-by-step instructions will start to appear in the message panel.
 
-Step 1:
-
- The user will be asked to select a map layer to query. To view the details of each map layer option, one clicks on the map layer name and clicks on the ‘Show attributes’ button and an attribute window will appear. To confirm a map layer selection, one clicks on  ‘Submit’.
+Step 1: The user will be asked to select a map layer to query. To view the details of each map layer option, one clicks on the map layer name and clicks on the ‘Show attributes’ button and an attribute window will appear. To confirm a map layer selection, one clicks on  ‘Submit’.
 
 Step 2: A query form appears in the message panel. Firstly, the user is presented with a ‘query cluster’ consisting of a query attribute input, a minimum value input and a maximum value input. This example illustrates what these inputs are for:
 
