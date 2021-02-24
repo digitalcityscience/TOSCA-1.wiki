@@ -114,13 +114,12 @@ Please note that the module calculates the time-map on the basis of the existing
 &nbsp;
 
 
-| Type of road  | Motorways | Trunk and primary | Secondary roads | Tertiary roads | Connecting roads | Service and track roads | Residential roads | Living streets | Footways |
-| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-|  Automobile | 80  | 60  | 50  | 50  | 50  | 50  | 40  | 15  | 0  |
-|  Bicycle | 0  | 0  | 12  | 12 | 12  | 12  | 12  | 12  | 12  |
-|  Walking | 0  | 0  | 5  | 5 | 5 | 5 | 5 | 5 | 5  |
-&nbsp;
-&nbsp;
+| Type of road | Motorways | Trunk and primary | Secondary roads | Tertiary roads | Connecting roads | Service and track roads | Residential roads | Living streets | Footways |
+| ----------- | ----------- | ----------- | ----------- | ----------- | ----------- | ----------- | ----------- | ----------- | ----------- |
+|  Automobile | 80 | 60 | 50 | 50 | 50 | 50 | 40 | 15 | 0 |
+|  Bicycle | 0 | 0 | 12 | 12 | 12 | 12 | 12 | 12 | 12 |
+|  Walking | 0 | 0 | 5 | 5 | 5 | 5 | 5 | 5 | 5 |
+
 
 
 In case the average speeds in the user’s chosen location are different from the ones used by the system, there is the possibility to adapt the average speeds for all road types and transport modes. This needs to be done by an administrator, who will find instructions in the [administrator's guide](https://github.com/citysciencelab/open-city-toolkit/wiki/Open-City-Toolkit-%E2%80%90-Administrator's-Guide).
