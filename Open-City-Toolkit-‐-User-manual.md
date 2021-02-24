@@ -108,58 +108,20 @@ Modules are computational functions that generate specific analytic results. The
 The ‘Calculate time map’ module creates an isochrone, showing the time it takes to reach any part of the selected area from a ‘start point’. 
 
 The time-map module can calculate the time map for three different transport modes: car, bicycle and by foot. At the start of the module, the user can choose between the three options. 
-Please note that the module calculates the time-map on the basis of the existing road network and does not consider bicycling or walking infrastructure. The speeds used for the calculations are averages for the different road types and transport modes, as shown in tables 1, 2 and 3.
+Please note that the module calculates the time-map on the basis of the existing road network and does not consider bicycling or walking infrastructure. The speeds used for the calculations are averages for the different road types and transport modes, as shown in table 1.
 
 &nbsp;
 &nbsp;
 
-**Table 1- Automobile**
-| Type of road  | Assigned values in km/hr |
-| ------------- | ------------- |
-|  Motorways | 80  |
-|  Trunk and primary | 60  |
-|  Secondary roads | 50  |
-|  Tertiary roads | 50  |
-|  Connecting roads | 50  |
-|  Service and track roads | 50  |
-|  Residential roads | 40  |
-|  Living streets | 15  |
-|  Footways | 0  |
 
+| Type of road  | Motorways | Trunk and primary | Secondary roads | Tertiary roads | Connecting roads | Service and track roads | Residential roads | Living streets | Footways |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+|  Automobile | 80  | 60  | 50  | 50  | 50  | 50  | 40  | 15  | 0  |
+|  Bicycle | 0  | 0  | 12  | 12 | 12  | 12  | 12  | 12  | 12  |
+|  Walking | 0  | 0  | 5  | 5 | 5 | 5 | 5 | 5 | 5  |
 &nbsp;
 &nbsp;
 
-**Table 2- Bicycle**
-| Type of road  | Assigned values in km/hr |
-| ------------- | ------------- |
-|  Motorways | 0  |
-|  Trunk and primary | 0  |
-|  Secondary roads | 12  |
-|  Tertiary roads | 12  |
-|  Connecting roads | 12  |
-|  Service and track roads | 12  |
-|  Residential roads | 12  |
-|  Living streets | 12  |
-|  Footways | 12  |
-
-&nbsp;
-&nbsp;
-
-**Table 3- Walking**
-| Type of road  | Assigned values in km/hr |
-| ------------- | ------------- |
-|  Motorways | 0  |
-|  Trunk and primary | 0  |
-|  Secondary roads | 5  |
-|  Tertiary roads | 5  |
-|  Connecting roads | 5  |
-|  Service and track roads | 5  |
-|  Residential roads | 5  |
-|  Living streets | 5  |
-|  Footways | 5  |
-
-&nbsp;
-&nbsp;
 
 In case the average speeds in the user’s chosen location are different from the ones used by the system, there is the possibility to adapt the average speeds for all road types and transport modes. This needs to be done by an administrator, who will find instructions in the [administrator's guide](https://github.com/citysciencelab/open-city-toolkit/wiki/Open-City-Toolkit-%E2%80%90-Administrator's-Guide).
 
