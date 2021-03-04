@@ -13,4 +13,4 @@ Contributing to the wiki is very easy, whether it is to-
 * Add an error you intercepted in the [troubleshooting](https://github.com/citysciencelab/open-city-toolkit/wiki/Troubleshooting) section
 * Add additional information that you think is missing
 
-Please be aware that any change you make in the wiki will change it for others as well. If you are not sure about the change you want to make, you can also create an issue [here.](https://github.com/citysciencelab/open-city-toolkit/issues).
+Please be aware that any change you make in the wiki will change it for others as well. If you are not sure about the change you want to make, you can also create an issue [here.](https://github.com/citysciencelab/open-city-toolkit/issues)
