@@ -7,3 +7,10 @@ The main functionality of the Open City Toolkit is to visualise and analyse comp
 The [user manual](https://github.com/citysciencelab/open-city-toolkit/wiki/Open-City-Toolkit-%E2%80%90-User-manual) is designed for actual users of the tool. It gives an overview of: the base settings needed before running the tool, a description of the modules, how to use the different modules for different urban analyses and offers an insight into conducting workshops with the Open City Toolkit.
 
 The [adminstrator's guide](https://github.com/citysciencelab/open-city-toolkit/wiki/Open-City-Toolkit-%E2%80%90-Administrator's-Guide) is targeted to technical administrators of local OCT installations. It provides a high-level overview of the system’s design and guides administrators in the setup of the tool, including hardware and software installation, data preparation and maintenance.
+
+Contributing to the wiki is very easy, whether it is to-
+* Document a new feature you developed
+* Add an error you intercepted in the [troubleshooting](https://github.com/citysciencelab/open-city-toolkit/wiki/Troubleshooting) section
+* Add additional information that you think is missing
+
+Please be aware that any change you make in the wiki will change it for others as well. If you are not sure about the change you want to make, you can also create an issue [here.](https://github.com/citysciencelab/open-city-toolkit/issues).
