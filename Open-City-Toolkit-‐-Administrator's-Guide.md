@@ -259,7 +259,7 @@ In order to upload a map file, use the “Add layer” function from the “Sett
 For a detailed description of this function please refer to the [OCT user manual.](https://github.com/citysciencelab/open-city-toolkit/wiki/Open-City-Tookit-(OCT)-:-User-manual)
 
 
-### 4.3.3 Changing road speeds for the `Calculate time map` module
+### 4.3.3 Changing road speeds for the 'Calculate time map' module
 
 Open City Toolkit provides a preset of default road speeds for the **Calculate time map** module, however, there might be situations where the user wants to change the preset speeds in order to have them align to the local road conditions.
 
