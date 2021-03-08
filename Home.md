@@ -8,9 +8,10 @@ The [user manual](https://github.com/citysciencelab/open-city-toolkit/wiki/Open-
 
 The [adminstrator's guide](https://github.com/citysciencelab/open-city-toolkit/wiki/Open-City-Toolkit-%E2%80%90-Administrator's-Guide) is targeted to technical administrators of local OCT installations. It provides a high-level overview of the system’s design and guides administrators in the setup of the tool, including hardware and software installation, data preparation and maintenance.
 
-Contributing to the wiki is very easy, whether it is to-
+Contributing to the wiki is very easy, whether it is to
 * Document a new feature you developed
-* Add an error you intercepted (in this case, please add it to the [troubleshooting](https://github.com/citysciencelab/open-city-toolkit/wiki/Troubleshooting) section)
+* Add an error you encountered (in this case, please add it to the [troubleshooting](https://github.com/citysciencelab/open-city-toolkit/wiki/Troubleshooting) section)
 * Add additional information you think should be made available
+* Make a correction in the text
 
 Please be aware that any change you make in the wiki will change it for others as well. If you are not sure about the change you want to make, you can also create an issue [here.](https://github.com/citysciencelab/open-city-toolkit/issues)
