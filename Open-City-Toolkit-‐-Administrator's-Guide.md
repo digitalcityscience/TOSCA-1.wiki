@@ -258,7 +258,28 @@ In order to upload a map file, use the “Add layer” function from the “Sett
 For a detailed description of this function please refer to the [OCT user manual.](https://github.com/citysciencelab/open-city-toolkit/wiki/Open-City-Tookit-(OCT)-:-User-manual)
 
 
+### 4.3.3 Changing road speeds for the `Calculate time map` module
 
+Open City Toolkit provides a preset of default road speeds for the **Calculate time map** module, however, there might be situations where the user wants to change the preset speeds in order to have them align to the local road conditions.
+
+To do so, the administrator should:
+1. change the content of these three files located under the `./grass/variables/defaults/` folder:
+   
+    `roads_speed_automobile_defaults`
+
+    `roads_speed_bicycle_defaults`
+   
+    `roads_speed_walking_defaults`
+
+2. delete the following files in the `./grass/` folder, because they will be generated from the "default" files when the `Calculate time map` re-runs:
+   
+    `roads_speed_automobile`
+   
+    `roads_speed_bicycle`
+   
+    `roads_speed_walking`
+
+3. If the system is currently running, re-run `Calculate time map` module to see the effects. If the system is not running, the change will take effect when the system runs next time.
 
 `
 
