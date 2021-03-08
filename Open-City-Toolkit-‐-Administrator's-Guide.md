@@ -42,7 +42,8 @@
 >>  [4.3.1.3 Configure OCT to use the layer](#4313-Configure-OCT-to-use-the-layer)
 >
 > [4.3.2 Managing maps in OCT](#432-Managing-maps-in-OCT)
-
+>
+> [4.3.3 Changing road speeds for the 'Calculate time map' module](#433-changing-road-speeds-for-the-calculate-time-map-module)
 
 
 
@@ -279,7 +280,7 @@ To do so, the administrator should:
    
     `roads_speed_walking`
 
-3. If the system is currently running, re-run `Calculate time map` module to see the effects. If the system is not running, the change will take effect when the system runs next time.
+3. If the system is currently running, re-run 'Calculate time map' module to see the effects. If the system is not running, the change will take effect when the system runs next time.
 
 `
 
