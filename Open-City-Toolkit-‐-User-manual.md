@@ -121,7 +121,7 @@ Please note that the module calculates the time-map on the basis of the existing
 
 | Type of road | Automobile | Bicycle | Walking | 
 | ----------- | ----------- | ----------- | ----------- |
-|  Motorways | 80 | 0 | 0 |
+|  Motorways | 100 | 0 | 0 |
 |  Trunk roads | 80 | 0 | 0 |
 |  Primary roads | 60 | 12 | 5 | 
 |  Secondary roads | 50 | 12 | 5 |  
@@ -129,8 +129,8 @@ Please note that the module calculates the time-map on the basis of the existing
 |  Connecting roads | 50 | 12 | 5 |  
 |  Service and track roads | 50 | 12 | 5 | 
 |  Residential roads | 40 | 12 | 5 | 
-|  Living streets | 15 | 12 | 5 | 
-|  Footways | 0 | 12 | 5 | 
+|  Living streets | 10 | 10 | 5 | 
+|  Footways | 0 | 5 | 5 | 
 
 &nbsp;
 &nbsp;
