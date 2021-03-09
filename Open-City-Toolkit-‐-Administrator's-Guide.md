@@ -272,7 +272,7 @@ To do so, the administrator should:
    
     `roads_speed_walking_defaults`
 
-2. delete the following files in the `./grass/` folder, because they will be generated from the "default" files when the `Calculate time map` re-runs:
+2. delete the following files in the `./grass/variables` folder, because they will be generated from the "default" files when the `Calculate time map` re-runs:
    
     `roads_speed_automobile`
    
