@@ -23,8 +23,6 @@
 > [3.5 Option 3: Cloud](#35-Option-3-Cloud)
 >
 > [3.6 Installation](#36-Installation)
->
-> [3.6 Installation](#36-Installation)
 
 **[4 Data preparation](#4-Data-preparation)**
 > [4.1 What you need to know](#41-What-you-need-to-know)
@@ -42,9 +40,10 @@
 >>  [4.3.1.3 Configure OCT to use the layer](#4313-Configure-OCT-to-use-the-layer)
 >
 > [4.3.2 Managing maps in OCT](#432-Managing-maps-in-OCT)
->
-> [4.3.3 Changing road speeds for the 'Calculate time map' module](#433-changing-road-speeds-for-the-calculate-time-map-module)
 
+**[5 Customization](#5-Customization)**
+>
+> [5.1 Changing road speeds for the 'Calculate time map' module](#51-changing-road-speeds-for-the-calculate-time-map-module)
 
 
 ## 1 Introduction
@@ -258,8 +257,9 @@ Besides the rather complicated process of configuring layers in GeoServer, OCT o
 In order to upload a map file, use the “Add layer” function from the “Settings” panel in OCT.
 For a detailed description of this function please refer to the [OCT user manual.](https://github.com/citysciencelab/open-city-toolkit/wiki/Open-City-Tookit-(OCT)-:-User-manual)
 
+## 5 Customization
 
-### 4.3.3 Changing road speeds for the ['Calculate time map'](https://github.com/citysciencelab/open-city-toolkit/wiki/Open-City-Toolkit-%E2%80%90-User-manual#31-calculate-time-map) module.
+## 5.1 Changing road speeds for the ['Calculate time map'](https://github.com/citysciencelab/open-city-toolkit/wiki/Open-City-Toolkit-%E2%80%90-User-manual#31-calculate-time-map) module.
 
 Open City Toolkit provides a preset of default road speeds for the **Calculate time map** module, however, there might be situations where the user wants to change the preset speeds in order to have them align to the local road conditions.
 
