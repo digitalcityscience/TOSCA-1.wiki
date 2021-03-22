@@ -101,7 +101,7 @@ Spatial resolution is the precision at which raster-based analyses (e.g., time-m
 
 Resolution is defined in metres. The user sets a resolution before running the time-map module. The system can only have one resolution at any given time. 
 
-To **set the resolution**, the user clicks on ‘Set resolution’ from the ‘Settings’ menu, types in the value in metres and clicks on ‘Submit’. Usually, for analyses on a city scale, 5-10 metres is a good resolution. However, for analysing a very large area (200 km²), the user may want to choose a resolution around 50 metres.
+To **set the resolution**, the user clicks on ‘Set resolution’ from the ‘Settings’ menu, types in the value in metres and clicks on ‘Submit’. Usually, for analyses on a city scale, 5-10 metres is a good resolution. However, for analysing a very large area (200 km²), the user may want to choose a resolution of around 50 metres.
 
 ## 3 Modules
 
