@@ -39,11 +39,23 @@ Figure 1 gives an overview of the interface.
 
 The workflow of the Open City Toolkit follows the logic of a regular GIS work session. First, the user provides a ‘basemap’ which contains the basic map layers of the area of concern. Then, the user sets the selection area in which computations will take place. 
 
+### Features
+
+* Click-on feature- The user can click on individual layers and see what the layer contains in detail. For this, the chosen layer needs to be switched on from the layer-switcher (eg. 'Markets and squares'). The user then can click on a polygon from this layer and a pop-up box displaying all the information contained in the chosen polygon will be displayed.
+
+* Measuring tool- This tool allows the user to measure areas drawn on the map. The process of using the measuring tool is similar to drawing a [selection area](https://github.com/citysciencelab/open-city-toolkit/wiki/Open-City-Toolkit-%E2%80%90-User-manual#23-selection). After drawing the polygon is completed, the measurement of the area (in square kilometer and square miles) and the perimeter (in kilometers and miles) is displayed.   
+
 Figure 2 illustrates the overall workflow of the tool. It describes the basic settings that need to be done before running each module. The detailed instructions for running each module are provided in the module section of this manual. 
 
 **Figure 2**
 
 [[images/8.jpg]]
+
+
+
+
+
+
 
 ## 2 Settings
 
