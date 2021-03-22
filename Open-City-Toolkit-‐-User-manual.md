@@ -3,6 +3,7 @@
 **Table of contents**
 
 **[1 Introduction](#1-introduction)**
+> [1.1 Features](#11-Features)
 
 **[2 Settings](#2-Settings)**
 > [2.1 Basemap](#21-Basemap)
@@ -39,7 +40,7 @@ Figure 1 gives an overview of the interface.
 
 The workflow of the Open City Toolkit follows the logic of a regular GIS work session. First, the user provides a ‘basemap’ which contains the basic map layers of the area of concern. Then, the user sets the selection area in which computations will take place. 
 
-### Features
+### 1.1 Features
 
 * Click-on feature- The user can click on individual layers and see what the layer contains in detail. For this, the chosen layer needs to be switched on from the layer-switcher (eg. 'Markets and squares'). The user then can click on a polygon from this layer and a pop-up box displaying all the information contained in the chosen polygon will be displayed.
 
