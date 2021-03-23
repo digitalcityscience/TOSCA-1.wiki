@@ -198,6 +198,16 @@ After you have downloaded an OSM extract, use the “Set basemap” function in 
 
 For a detailed description of this function please refer to the OCT user manual or the corresponding video tutorial describing the general overview, user interface and settings.
 
+#### Data quality
+
+The quality of the analyses depends heavily on the quality of the OpenStreetMap data extract used as basemap. It is part of OSM's nature as a crowdsourcing project driven by volunteers that the quality of its spatial data may vary strongly, depending on the location. While some areas are mapped with great detail, in others you may find only a rudimentary road network and sparse infrastructure data.
+
+E .g., in terms of the time map module, which calculate isochrone layers based on a routing graph, the analysis relies on the topological correctness of the road network provided by OSM. If, for example, roads that are connected in reality aren't properly connected in the dataset, the routing across such links will fail, resulting in an incorrect time map result. In order to fix such issues, you are encouraged to edit the OSM data directly. In this case other users of the data will benefit from the improvements as well.
+
+An overview of help resources regarding OSM editing can be found on this page: https://www.openstreetmap.org/help
+
+After you have successfully updated the OSM data to be used with OCT, you need to reimport the data using the "Set basemap" function.
+
 ### 4.3 Thematic maps
 
 While some relevant map layers such as roads, waterways, and buildings are generated automatically, it is often necessary to import custom thematic maps and datasets into OCT as well. Depending on the type of geodata and the intended use, there are different ways to import them.
