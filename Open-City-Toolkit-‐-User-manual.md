@@ -226,7 +226,7 @@ The work-flow diagram in Figure 8 describes how to use the Cotopaxi eruption sce
 
 ### 4 Map tools
 
-* Get-feature-info- The user can click on individual layers and see what the layer contains in detail. For this, the chosen layer needs to be switched on from the layer-switcher (eg. 'Markets and squares'). The user then can click on a polygon from this layer and a pop-up box displaying all the information contained in the chosen polygon will be displayed.
+*** Get-feature-info**- The user can click on individual layers and see what the layer contains in detail. For this, the chosen layer needs to be switched on from the layer-switcher (eg. 'Markets and squares'). The user then can click on a polygon from this layer and a pop-up box displaying all the information contained in the chosen polygon will be displayed.
 
 Figure 9 shows an example of what displays when you click on a layer, in this case 'Markets and squares'.
 
@@ -234,7 +234,7 @@ Figure 9 shows an example of what displays when you click on a layer, in this ca
 
 [[images/15.png]]
 
-* Measuring tool- This tool allows the user to measure areas drawn on the map. The process of using the measuring tool is similar to drawing a [selection area](https://github.com/citysciencelab/open-city-toolkit/wiki/Open-City-Toolkit-%E2%80%90-User-manual#23-selection). After drawing the polygon is completed, the measurement of the area (in square kilometer and square miles) and the perimeter (in kilometers and miles) is displayed.   
+* **Measuring tool**- This tool allows the user to measure areas drawn on the map. The process of using the measuring tool is similar to drawing a [selection area](https://github.com/citysciencelab/open-city-toolkit/wiki/Open-City-Toolkit-%E2%80%90-User-manual#23-selection). After drawing the polygon is completed, the measurement of the area (in square kilometer and square miles) and the perimeter (in kilometers and miles) is displayed.   
 
 
 
