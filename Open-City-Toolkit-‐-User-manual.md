@@ -3,7 +3,7 @@
 **Table of contents**
 
 **[1 Introduction](#1-introduction)**
-> [1.1 Features](#11-Features)
+
 
 **[2 Settings](#2-Settings)**
 > [2.1 Basemap](#21-Basemap)
