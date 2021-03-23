@@ -228,6 +228,8 @@ The work-flow diagram in Figure 8 describes how to use the Cotopaxi eruption sce
 
 * Get-feature-info- The user can click on individual layers and see what the layer contains in detail. For this, the chosen layer needs to be switched on from the layer-switcher (eg. 'Markets and squares'). The user then can click on a polygon from this layer and a pop-up box displaying all the information contained in the chosen polygon will be displayed.
 
+Figure 9 shows an example of what displays when you click on a layer, in this case 'Markets and squares'.
+
 **Figure 9**
 
 [[images/15.png]]
