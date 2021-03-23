@@ -42,7 +42,7 @@ Figure 1 gives an overview of the interface.
 
 The workflow of the Open City Toolkit follows the logic of a regular GIS work session. First, the user provides a ‘basemap’ which contains the basic map layers of the area of concern. Then, the user sets the selection area in which computations will take place. 
 
-Figure 2 illustrates the overall workflow of the tool. It describes the basic settings that need to be done before running each module. The detailed instructions for running each module are provided in the module section of this manual. 
+Figure 2 illustrates the overall workflow of the tool. It describes the basic settings that need to be done before running each module. The detailed instructions for running each module are provided in the [module](https://github.com/citysciencelab/open-city-toolkit/wiki/Open-City-Toolkit-%E2%80%90-User-manual#3-modules) section of this manual. 
 
 **Figure 2**
 
