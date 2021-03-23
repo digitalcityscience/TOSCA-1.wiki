@@ -21,7 +21,9 @@
 > 
 > [3.3 Cotopaxi eruption scenarios](#33-Cotopaxi-eruption-scenarios) 
 
-**[4 Workshops with the Open City Toolkit](#4-Workshops-with-the-Open-City-Toolkit)**
+**[4 Map tools](#4-Map-tools)**
+
+**[5 Workshops with the Open City Toolkit](#5-Workshops-with-the-Open-City-Toolkit)**
 
 
 
@@ -39,12 +41,6 @@ Figure 1 gives an overview of the interface.
 [[images/7.jpg]]
 
 The workflow of the Open City Toolkit follows the logic of a regular GIS work session. First, the user provides a ‘basemap’ which contains the basic map layers of the area of concern. Then, the user sets the selection area in which computations will take place. 
-
-### 1.1 Features
-
-* Click-on feature- The user can click on individual layers and see what the layer contains in detail. For this, the chosen layer needs to be switched on from the layer-switcher (eg. 'Markets and squares'). The user then can click on a polygon from this layer and a pop-up box displaying all the information contained in the chosen polygon will be displayed.
-
-* Measuring tool- This tool allows the user to measure areas drawn on the map. The process of using the measuring tool is similar to drawing a [selection area](https://github.com/citysciencelab/open-city-toolkit/wiki/Open-City-Toolkit-%E2%80%90-User-manual#23-selection). After drawing the polygon is completed, the measurement of the area (in square kilometer and square miles) and the perimeter (in kilometers and miles) is displayed.   
 
 Figure 2 illustrates the overall workflow of the tool. It describes the basic settings that need to be done before running each module. The detailed instructions for running each module are provided in the module section of this manual. 
 
@@ -227,7 +223,19 @@ The work-flow diagram in Figure 8 describes how to use the Cotopaxi eruption sce
 
 [[images/10.jpg]]
 
-### 4 Workshops with the Open City Toolkit
+
+### 4 Map tools
+
+* Get-feature-info- The user can click on individual layers and see what the layer contains in detail. For this, the chosen layer needs to be switched on from the layer-switcher (eg. 'Markets and squares'). The user then can click on a polygon from this layer and a pop-up box displaying all the information contained in the chosen polygon will be displayed.
+
+* Measuring tool- This tool allows the user to measure areas drawn on the map. The process of using the measuring tool is similar to drawing a [selection area](https://github.com/citysciencelab/open-city-toolkit/wiki/Open-City-Toolkit-%E2%80%90-User-manual#23-selection). After drawing the polygon is completed, the measurement of the area (in square kilometer and square miles) and the perimeter (in kilometers and miles) is displayed.   
+
+
+
+
+
+
+### 5 Workshops with the Open City Toolkit
 
 In order to make urban development processes more comprehensible, predictable and interactive, GIZ & HCU have developed this scalable, mobile and low-cost tool based on multi-touch table technology. The interactive technology can be used to visualise and analyse complex urban data, jointly among local practitioners and/or with citizens. It can complement "traditional" forms of public participation as well as purely internet-based forms of participation, or support multi-stakeholder decision-making. Thus, the quality and effectiveness of consultation and participation of both public and institutional stakeholders increases, fostering more transparent and evidence-based planning and driving digitalisation in different sectors of local city governments. Furthermore, it helps public administrations to overcome the sectoral divide by sharing spatial data in an easy and comprehensive way.
 
