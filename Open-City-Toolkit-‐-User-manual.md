@@ -177,6 +177,8 @@ The workflow diagram in Figure 5 describes how to use the â€˜calculate time mapâ
 
 [[images/9.jpg]]
 
+While using the time map module, please be aware that the analysis is based on the road network derived from OpenStreetMap data, which may be inaccurate in some places. Please refer to the "Basemap" section in the Administrator's manual for more information.
+
 ### 3.2 Query area
 
 To query an area means to filter the map features/elements based on some user-defined values. For example, one can query a housing map layer based on the household population and monthly income, and only the houses within the corresponding value range will be returned. 
