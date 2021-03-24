@@ -35,7 +35,7 @@ The Open City Toolkit is a web-based geographic information system (GIS) for mul
 The main functionality of the Open City Toolkit is to visualise and analyse complex urban data, jointly among local practitioners and with citizens.
 
 
-**Figure 1- An overview of the interface**
+**Figure 1- An overview of the user interface**
 
 [[images/7.jpg]]
 
