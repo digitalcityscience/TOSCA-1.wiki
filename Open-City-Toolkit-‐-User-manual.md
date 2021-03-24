@@ -34,9 +34,8 @@ The Open City Toolkit is a web-based geographic information system (GIS) for mul
 
 The main functionality of the Open City Toolkit is to visualise and analyse complex urban data, jointly among local practitioners and with citizens.
 
-Figure 1 gives an overview of the interface.
 
-**Figure 1**
+**Figure 1- An overview of the interface**
 
 [[images/7.jpg]]
 
@@ -44,7 +43,7 @@ The workflow of the Open City Toolkit follows the logic of a regular GIS work se
 
 Figure 2 illustrates the overall workflow of the tool. It describes the basic settings that need to be done before running each module. The detailed instructions for running each module are provided in the [module](https://github.com/citysciencelab/open-city-toolkit/wiki/Open-City-Toolkit-%E2%80%90-User-manual#3-modules) section of this manual. 
 
-**Figure 2**
+**Figure 2- An overview of the work-flow**
 
 [[images/8.jpg]]
 
@@ -82,9 +81,8 @@ When the download is complete, the user clicks on the ‘Choose file’ button i
 
 In order to view the area of the uploaded basemap, the layer “Basemap bounding box” can be activated in the layer switcher.
 
-The workflow diagram in Figure 3 describes how to add a basemap:
 
-**Figure 3**
+**Figure 3- Work-flow to add a base-map**
 
 [[images/12.jpg]]
 
@@ -167,9 +165,8 @@ Step 3:  The user is asked to draw an affected area. This step is optional, so o
 
 After the above steps are done, the calculation should start. The time it will take varies from a few seconds to around one minute depending on the ‘resolution’ value and the size of the ‘selection’ area. When the process is complete, the user clicks on the ‘Results’ button at the top of the screen to view the PDF result. Alternatively, he/she can switch on the ‘Road-level time map’ from the layer switcher on the right side to view the results on the map window.
 
-The workflow diagram in Figure 5 describes how to use the ‘calculate time map’ module:
 
-**Figure 5**
+**Figure 5- Work-flow to run the 'calculate time map' module**
 
 [[images/9.jpg]]
 
@@ -193,9 +190,7 @@ One can add query clusters by clicking on the ‘+’ button, and remove query c
 
 After the query clusters are set, the user clicks on ‘OK’ to start the calculation process. When the process completes, a PDF result will appear in the results window.
 
-The workflow diagram in Figure 6 describes how to use the ‘query’ module:
-
-**Figure 6**
+**Figure 6- Work-flow to run the 'query' module**
 
 [[images/11.jpg]]
 
@@ -217,9 +212,7 @@ Step 2: One is asked to choose an attribute and a value. Some values are already
 
 Step 3: The user is presented with a list of layers to query from. This will include the layers (if any) in the layer switcher and those added by the user through the ‘add layer’ function. After choosing the layer to analyse the effects on, one clicks on ‘Submit’. The PDF results can be viewed in the ‘Results’ window.
 
-The work-flow diagram in Figure 8 describes how to use the Cotopaxi eruption scenario module:
-
-**Figure 8**
+**Figure 8- Work-flow to run the 'Cotopaxi eruption scenario' module**
 
 [[images/10.jpg]]
 
