@@ -228,7 +228,7 @@ The data source (in GeoServer terminology it is called store) has to be prepared
 * EPSG 4326 projection is expected, to avoid long projection transformation processing time during the layer import into OCT.
 * UTF-8 character encoding is expected, to avoid incorrectly displayed characters.
 * Ambiguities and misspellings in the data shall be avoided.
-* Data topology shall be checked in order to avoid polygon overlaps or dangling nodes within the geometry. See QGIS Topology
+* Data topology shall be checked in order to avoid polygon overlaps or dangling nodes within the geometry. See [QGIS Topology](https://docs.qgis.org/2.8/en/docs/gentle_gis_introduction/topology.html).
 
 * **Detailed metadata are required:**
 
