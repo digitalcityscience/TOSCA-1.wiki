@@ -274,7 +274,7 @@ For a detailed description of this function please refer to the [OCT user manual
 Open City Toolkit provides a preset of default road speeds for the **Calculate time map** module, however, there might be situations where the user wants to change the preset speeds in order to have them align to the local road conditions.
 
 To do so, the administrator should:
-1. change the content of these three files located under the `./grass/variables/defaults/` folder:
+1. Change the content of these three files located under the `./grass/variables/defaults/` folder:
    
     `roads_speed_automobile_defaults`
 
@@ -282,7 +282,7 @@ To do so, the administrator should:
    
     `roads_speed_walking_defaults`
 
-2. delete the following files in the `./grass/variables` folder, because they will be generated from the "default" files when the `Calculate time map` re-runs:
+2. Delete the following files in the `./grass/variables` folder, because they will be generated from the "default" files when the `Calculate time map` re-runs:
    
     `roads_speed_automobile`
    
