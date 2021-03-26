@@ -35,7 +35,7 @@ The Open City Toolkit is a web-based geographic information system (GIS) for mul
 The main functionality of the Open City Toolkit is to visualise and analyse complex urban data, jointly among local practitioners and with citizens.
 
 
-**Figure 1- An overview of the user interface**
+**Figure 1- Overview of the user interface**
 
 [[images/7.jpg]]
 
@@ -43,7 +43,7 @@ The workflow of the Open City Toolkit follows the logic of a regular GIS work se
 
 Figure 2 illustrates the overall workflow of the tool. It describes the basic settings that need to be done before running each module. The detailed instructions for running each module are provided in the [module](https://github.com/citysciencelab/open-city-toolkit/wiki/Open-City-Toolkit-%E2%80%90-User-manual#3-modules) section of this manual. 
 
-**Figure 2- An overview of the work-flow**
+**Figure 2- Overview of the general work-flow**
 
 [[images/8.jpg]]
 
@@ -121,7 +121,7 @@ The ‘Calculate time map’ module creates an isochrone, showing the time it ta
 The time-map module can calculate the time map for three different transport modes: car, bicycle and by foot. At the start of the module, the user can choose between the three options. 
 Please note that the module calculates the time-map on the basis of the existing road network and does not consider bicycling or walking infrastructure. The speeds used for the calculations are averages for the different road types and transport modes, as shown in table 1.
 
-**Table 1- Average road speeds**
+**Table 1 - Average road speeds**
 &nbsp;
 &nbsp;
 
@@ -150,7 +150,7 @@ Remember, the calculation will be carried out within the ‘selection’ area on
 
 Figure 4 is an example of the PDF result, which is the type of output to be expected when using the calculate time-map module. The yellow cross is the startpoint from where the time taken to reach the perimeter of the chosen selection area (shown by the shape of the base-map) is calculated. The irregular quadrilateral is the ‘affected area’. The parts of the road network in green show that these are the fastest parts to access (in roughly three and half minutes, as shown in the legend), while the affected area significantly affects time taken to reach other parts of the selection area due to slowing down of speeds in the affected area. The parts in red show that they take the longest to reach (up to 7 to 9 minutes) and yellow and orange parts take less time in comparison.
 
-**Figure 4- An example of a PDF result of the time map module**
+**Figure 4 - PDF result example of the time map module**
 
 [[images/13.jpg]]
 To start the calculation, the user selects ‘Calculate time map’ from the ‘Modules’ menu, clicks ‘Run’, and the guide for each step will appear in the message panel.
@@ -166,7 +166,7 @@ Step 3:  The user is asked to draw an affected area. This step is optional, so o
 After the above steps are done, the calculation should start. The time it will take varies from a few seconds to around one minute depending on the ‘resolution’ value and the size of the ‘selection’ area. When the process is complete, the user clicks on the ‘Results’ button at the top of the screen to view the PDF result. Alternatively, he/she can switch on the ‘Road-level time map’ from the layer switcher on the right side to view the results on the map window.
 
 
-**Figure 5- Work-flow to run the 'calculate time map' module**
+**Figure 5 - Work-flow to run the 'calculate time map' module**
 
 [[images/9.jpg]]
 
@@ -190,7 +190,7 @@ One can add query clusters by clicking on the ‘+’ button, and remove query c
 
 After the query clusters are set, the user clicks on ‘OK’ to start the calculation process. When the process completes, a PDF result will appear in the results window.
 
-**Figure 6- Work-flow to run the 'query' module**
+**Figure 6 - Work-flow to run the 'query' module**
 
 [[images/11.jpg]]
 
@@ -202,7 +202,7 @@ There are three types of threats identified: ash fall, lahar flows and lava flow
 
 Figure 7 is an example of an output with the cotopaxi eruption scenarios module. It shows the farmlands potentially affected by lahar flows in the type 5 (lahar) risk zones. In the result, the red striped area is the lahar risk zone, and the polygons with the grey fill are the affected farmlands.
 
-**Figure 7- An example of an output of the cotopaxi eruption scenarios module**
+**Figure 7 - Output example of the 'Cotopaxi eruption scenario' module**
 
 [[images/14.jpg]]
 
@@ -212,7 +212,7 @@ Step 2: One is asked to choose an attribute and a value. Some values are already
 
 Step 3: The user is presented with a list of layers to query from. This will include the layers (if any) in the layer switcher and those added by the user through the ‘add layer’ function. After choosing the layer to analyse the effects on, one clicks on ‘Submit’. The PDF results can be viewed in the ‘Results’ window.
 
-**Figure 8- Work-flow to run the 'Cotopaxi eruption scenario' module**
+**Figure 8 - Work-flow to run the 'Cotopaxi eruption scenario' module**
 
 [[images/10.jpg]]
 
@@ -223,7 +223,7 @@ Step 3: The user is presented with a list of layers to query from. This will inc
 
 Figure 9 shows an example of what displays when you click on a layer, in this case 'Markets and squares'.
 
-**Figure 9- An example of the 'get-feature-info' map tool**
+**Figure 9 - Example of the 'get-feature-info' map tool**
 
 [[images/15.png]]
 &nbsp;
