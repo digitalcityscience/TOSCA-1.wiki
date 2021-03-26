@@ -35,7 +35,7 @@ The Open City Toolkit is a web-based geographic information system (GIS) for mul
 The main functionality of the Open City Toolkit is to visualise and analyse complex urban data, jointly among local practitioners and with citizens.
 
 
-**Figure 1- Overview of the user interface**
+**Figure 1 - Overview of the user interface**
 
 [[images/7.jpg]]
 
@@ -43,7 +43,7 @@ The workflow of the Open City Toolkit follows the logic of a regular GIS work se
 
 Figure 2 illustrates the overall workflow of the tool. It describes the basic settings that need to be done before running each module. The detailed instructions for running each module are provided in the [module](https://github.com/citysciencelab/open-city-toolkit/wiki/Open-City-Toolkit-%E2%80%90-User-manual#3-modules) section of this manual. 
 
-**Figure 2- Overview of the general work-flow**
+**Figure 2 - Overview of the general work-flow**
 
 [[images/8.jpg]]
 
@@ -82,7 +82,7 @@ When the download is complete, the user clicks on the ‘Choose file’ button i
 In order to view the area of the uploaded basemap, the layer “Basemap bounding box” can be activated in the layer switcher.
 
 
-**Figure 3- Work-flow to add a base-map**
+**Figure 3 - Work-flow to add a base-map**
 
 [[images/12.jpg]]
 
