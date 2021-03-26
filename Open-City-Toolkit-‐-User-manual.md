@@ -121,7 +121,7 @@ The ‘Calculate time map’ module creates an isochrone, showing the time it ta
 The time-map module can calculate the time map for three different transport modes: car, bicycle and by foot. At the start of the module, the user can choose between the three options. 
 Please note that the module calculates the time-map on the basis of the existing road network and does not consider bicycling or walking infrastructure. The speeds used for the calculations are averages for the different road types and transport modes, as shown in table 1.
 
-**Table 1**
+**Table 1- Average road speeds**
 &nbsp;
 &nbsp;
 
@@ -150,7 +150,7 @@ Remember, the calculation will be carried out within the ‘selection’ area on
 
 Figure 4 is an example of the PDF result, which is the type of output to be expected when using the calculate time-map module. The yellow cross is the startpoint from where the time taken to reach the perimeter of the chosen selection area (shown by the shape of the base-map) is calculated. The irregular quadrilateral is the ‘affected area’. The parts of the road network in green show that these are the fastest parts to access (in roughly three and half minutes, as shown in the legend), while the affected area significantly affects time taken to reach other parts of the selection area due to slowing down of speeds in the affected area. The parts in red show that they take the longest to reach (up to 7 to 9 minutes) and yellow and orange parts take less time in comparison.
 
-**Figure 4**
+**Figure 4- An example of a PDF result of the time map module**
 
 [[images/13.jpg]]
 To start the calculation, the user selects ‘Calculate time map’ from the ‘Modules’ menu, clicks ‘Run’, and the guide for each step will appear in the message panel.
@@ -202,7 +202,7 @@ There are three types of threats identified: ash fall, lahar flows and lava flow
 
 Figure 7 is an example of an output with the cotopaxi eruption scenarios module. It shows the farmlands potentially affected by lahar flows in the type 5 (lahar) risk zones. In the result, the red striped area is the lahar risk zone, and the polygons with the grey fill are the affected farmlands.
 
-**Figure 7**
+**Figure 7- An example of an output of the cotopaxi eruption scenarios module**
 
 [[images/14.jpg]]
 
