@@ -223,7 +223,7 @@ Step 3: The user is presented with a list of layers to query from. This will inc
 
 Figure 9 shows an example of what displays when you click on a layer, in this case 'Markets and squares'.
 
-**Figure 9**
+**Figure 9- An example of the 'get-feature-info' map tool*
 
 [[images/15.png]]
 &nbsp;
