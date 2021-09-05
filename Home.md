@@ -1,4 +1,4 @@
-Welcome to the Open City Tookit wiki!
+Welcome to the Toolkit for Open and Sustainable City Planning and Analysis (TOSCA) wiki!
 
 The Toolkit for Open and Sustainable City Planning and Analysis (TOSCA) was developed in cooperation between the Digital City Science of the HafenCity University Hamburg (HCU) and Deutsche Gesellschaft für Internationale Zusammenarbeit GmbH (GIZ) in India and Ecuador. It is an open source tool and the software for this project is based entirely on open source components. 
 The Toolkit for Open and Sustainable City Planning and Analysis is a web-based geographic information system (GIS) for multi-touch tables that is optimised for the use by non-GIS-experts. It supports integrated and participatory urban planning processes, fostering dialogue between governments and citizens and exchange of knowledge and data between government departments.
